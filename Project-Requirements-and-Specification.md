@@ -185,7 +185,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - When: User click the ‘Fork’ button
   - Then: Corresponding plan will forked, so that user can watch it on ‘My Travel Page’. There would be no page move for the fork.
 * Exceptions
-  - It can be the plan which is already forked by the user. 
+  - When the user click the 'Fork' button for plan which is already forked, alert "already forked". 
 
 
 
