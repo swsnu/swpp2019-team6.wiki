@@ -18,18 +18,18 @@ Specifically, we expect people who already have plan roughly, who wants to make 
 There are several apps related to making trip plans. Triple, Travel Note, TripAdvisor are those.
 
 * Triple
-- Platform for overall trip-planning providing trip-related information(flight, hotels, spots) with practical ones like currency, language of the target city additionally.
-- Place recommendation such as landmarks and restaurants based on map.
+  - Platform for overall trip-planning providing trip-related information(flight, hotels, spots) with practical ones like currency, language of the target city additionally.
+  - Place recommendation such as landmarks and restaurants based on map.
 
 * Travel Note
-- Platform for recording and sharing travel experiences with others using tags.
-- Concentrating on recording travel experiences, not able to construct trip plans.
+  - Platform for recording and sharing travel experiences with others using tags.
+  - Concentrating on recording travel experiences, not able to construct trip plans.
 
 * TripAdvisor
-- Provides overall trip-related information like activities, hotels, restaurants, flights.
-- Having lots of active users, thus providing actual community with users all around the world.
-- Not good for making plans for trip, actually concentrating on providing social network community that users can collect information and communicate with others based on their experiences.
-- Too complicated app with too much features, which is not suitable for the users trying to making plans only.
+  - Provides overall trip-related information like activities, hotels, restaurants, flights.
+  - Having lots of active users, thus providing actual community with users all around the world.
+  - Not good for making plans for trip, actually concentrating on providing social network community that users can collect information and communicate with others based on their experiences.
+  - Too complicated app with too much features, which is not suitable for the users trying to making plans only.
 
 # User Stories
 ### Feature 1. Logging in (Example)
