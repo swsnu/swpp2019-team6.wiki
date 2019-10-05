@@ -2,7 +2,7 @@
 _Requirments and Specification Document_
 
 # Revision History
-* Rev. 1.0 2019-10-06 - initial version
+* Rev. 1.0 2019-10-05 - initial version
 
 # Project Abstract
 
