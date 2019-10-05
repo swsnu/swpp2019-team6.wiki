@@ -222,3 +222,41 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 - The world map is moved toward right side repeatedly.
 - When a user clicks `Sign up`, this page would ask the user `email`, `password`, `nickname`.
 - Login feature connected with social service like Google+, Facebook will be added.
+
+![My travel Page](https://user-images.githubusercontent.com/44163510/66252376-cf906180-e795-11e9-9d70-edf744e2a137.png)
+
+- My Travel Page is a management page of the user. User can add a new travel plan, edit his/her own travel plans.
+- Each travel schedule should be formed with `thumbnail`, `title`, `period`, `tags`, `description`. The thumbnail can be added from user, or we can get one of pictures of travel sites from google maps api.
+
+![User travel Page](https://user-images.githubusercontent.com/44163510/66252382-da4af680-e795-11e9-8407-df0f0c721003.png)
+
+- This page is user table page. A user can see other travel schedule which is set to `public` from schedule maintainer. Other stuff is same from My Travel Page.
+
+![Reent Travel Page](https://user-images.githubusercontent.com/44163510/66252384-e2a33180-e795-11e9-8644-487e44861010.png)
+
+- When users click the top left icon, the page will show some recent registered schedules and popular schedules.
+- When users search some POI data at top search bar, some relative search list will be presented.
+
+![Create Travel Schedule](https://user-images.githubusercontent.com/44163510/66252385-ec2c9980-e795-11e9-9f0f-205450c23043.png)
+
+- Users can create his/her plan schedule with any content.
+- User must set the title of schedule and the period of the plan.
+- A day schedule will be spanned with click the triangle icon.
+- User should set the time period of specific place schedule first.
+- When user add a plan component, he/she would drag the bottom icon to where it will be added. Then user add some more information about the schedule. The bottom icon is kind of something to enjoy traveling, e.g. famous restaurant, transportation, hotels, natural scenery, shopping.
+- The picture or description of the place could be added later at `edit schedule page`.
+
+![Travel Schedule Detail](https://user-images.githubusercontent.com/44163510/66252386-f2227a80-e795-11e9-9505-1700a071617b.png)
+
+- When user click the schedule component, the page is moved to schedule detail page. This page contains all information about schedule, some reactions of the schedule.
+- When users click `Fork` button, this schedule is cloned to his/her own page and this could be dealt with different schedule.
+- The user who owns this schedule would click `Edit` button to edit some place or description.
+
+![Travel Settings](https://user-images.githubusercontent.com/44163510/66252390-f8185b80-e795-11e9-9cf4-680c2e74cdda.png)
+
+- Each plan schedule has to have this schedule setting page.
+- User can search collaborator of schedule. Collaborator could get some authority of the schedule. When user search the user id, the recommended user id will be listed.
+- When user set the schedule to `private`, the schedule will be shown only maintainer.
+
+
+
