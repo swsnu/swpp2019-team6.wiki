@@ -210,4 +210,8 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 
 
 # User Interface Requirements
-content
+##Story Board
+![Story Board](https://user-images.githubusercontent.com/44163510/66252330-411be000-e795-11e9-8a85-f89ead5532bf.png) 
+
+- All page can go to `Login Page` when click the logout button
+- All page except login page can go to `Recent schedule page when click the top left icon button
