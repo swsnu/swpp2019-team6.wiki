@@ -32,7 +32,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - Too complicated app with too much features, which is not suitable for the users trying to making plans only.
 
 # User Stories
-### Feature N. Accessing to main page
+### Feature 1. Accessing to main page
 * Scenario: A user wants to main page to start the Tripplannet service
 * Acceptance Test:
    - Given: A user open the web browser connected on internet
@@ -41,7 +41,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
    - The server for Tripplannet does not work for some reasons
 
-### Feature N. Sign up for a new account
+### Feature 2. Sign up for a new account
 * Scenario: A user wants to sign up for Tripplannet service as a new user. 
 * Acceptance Test:
    - Given: A user is at main login page(page 1)
@@ -49,7 +49,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
    - Then: A users moves to ‘Sign up’ page(to be added) Tripplannet’s start page(page 2) shows up. 
 * Exceptions:
 
-### Feature 1. Logging in (Example)
+### Feature 3. Logging in
 * Scenario: A user wants to log in to Triplannet website, as Triplannet service requires all users to login.
 * Acceptance Test:
   - Given: The user is not logged in and is on the _login page(1)_.
@@ -59,7 +59,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - If the user gives wrong email or password, login fails and the user stays on the _login page_.
   - If the user tries to access service pages that needs login typing url manually, the user is redirected to _login page_.
 
-### Feature N. Creating a new plan
+### Feature 4. Creating a new plan
 * Scenario: A user wants to make a new plan using our service.
 * Acceptance test:
   - Given: The user is logged in and on my travel page(2)
@@ -68,7 +68,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the user is logged out in another tab, then the user is redirected to the login page(1).
 
-### Feature N. Editing an existing plan
+### Feature 5. Editing an existing plan
 * Scenario: A user wants to edit an existing plan.
 * Acceptance test:
   - Given: The user is on travel schedule detail page(6), and the user is the author of the plan.
@@ -77,7 +77,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the user is not the author of the plan, then ‘Edit’ button is disabled.
 
-### Feature N. Setting an travel period
+### Feature 6. Setting an travel period
 * Scenario: A user wants to set the period of a trip when making a plan for it.
 * Acceptance test:
   - Given: The user is on travel settings page(7).
@@ -87,7 +87,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - If the user already has some items in the plan and changes the trip period, then the items on ‘Day N’ are still in ‘Day N’ even though its date changes.
   - If the user tries to shorten the period so that some items in some last days cannot be mapped to new days, then the user will be alerted with the message ‘Items in day a~b will be deleted. Are you sure?’ after clicking ‘confirm’.
 
-### Feature N. Adding an item to the plan
+### Feature 7. Adding an item to the plan
 * Scenario: A user wants to add a new item to the plan.
 * Acceptance test:
   - Given: The user is on create travel schedule page(5).
@@ -96,7 +96,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the user didn’t drop an icon at proper location(e.g. outside of the schedule section), then nothing should happen.
 
-### Feature N. Deleting an item from the plan
+### Feature 8. Deleting an item from the plan
 * Scenario: A user wants to delete an item from the plan.
 * Acceptance test:
   - Given: The user is on create travel schedule page(5).
@@ -106,7 +106,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - If the user presses ‘cancel’ on the pop-up, then the block should be on its original location.
   - If the user drag and drops an icon to the trash can, then nothing should happen.
 
-### Feature N. Rearranging the order of items on schedule
+### Feature 9. Rearranging the order of items on schedule
 * Scenario: A user wants to change the order of items on schedule.
 * Acceptance test:
   - Given: The user is on travel schedule page(5) and some items are on the schedule.
@@ -115,7 +115,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the user didn’t drop an icon at proper location(e.g. outside of the schedule section), then nothing should happen.
 
-### Feature N. Changing the title of an item block
+### Feature 10. Changing the title of an item block
 * Scenario: A user wants to change the title of an item block
 * Acceptance test:
   - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
@@ -124,7 +124,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the title of the item block is left blank, then the title of the block should not change. (title should not be blank)
 
-### Feature N. Adding a location information to an item block
+### Feature 11. Adding a location information to an item block
 * Scenario: A user wants to add a location information to an item block.
 * Acceptance test:
   - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
@@ -134,7 +134,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - If the user clicks ‘X’ button when searching, then the search box is closed and no information should added.
   - If the user clicks ‘map’ button of the item block that already has location information and map, these should be replaced with new result of the recent search.
 
-### Feature N. Adding a memo to an item block
+### Feature 12. Adding a memo to an item block
 * Scenario: A user wants to add a memo to an item block.
 * Acceptance test:
   - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
@@ -143,7 +143,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the user clicks ‘cancel’ after some modification happened, the user should be alerted with the message ‘Changes will be lost’.
 
-### Feature N. Adding pictures to an item block
+### Feature 13. Adding pictures to an item block
 * Scenario: A user wants to add pictures to an item block.
 * Acceptance test:
   - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
@@ -152,7 +152,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the user clicks ‘cancel’ after some modification happened, the user should be alerted with the message ‘Changes will be lost’.
 
-### Feature N. Adding collaborators
+### Feature 14. Adding collaborators
 * Scenario: A user wants to add collaborators for a specific schedule.
   - Given: The user is on travel settings page(7), and will-be collaborators is signed up for Triplannet.
   - When: The user types in the id of a will-be collaborator, and clicks the exact account he or she was looking for.
@@ -160,7 +160,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - If the user types in an id that doesn’t exist, then no results will be suggested for user account.
 
-### Feature 5. Searching for plan
+### Feature 15. Searching for plan
 * Scenario: A user wants to search for the other people’s plan
 * Acceptance Test
   - Given: Logined user on some page (all pages have search tab)
@@ -176,7 +176,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions
   - When user click search icon without putting keyword on search tab, user will see a plans with a highest popularity.
 
-### Feature 6. Searching for a User
+### Feature 16. Searching for a User
 * Scenario: A user wants to search for other user who have interesting travel plans
 * Acceptance Test
   - Given: Logined user on some page (all pages have search tab)
@@ -187,7 +187,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions
   - When the search keyword is not appropriate, there can be no user on the list of preview, just places.
 
-### Feature 7. Watching other people’s plan
+### Feature 17. Watching other people’s plan
 * Scenario: A user wants to watch other people’s plan with detail
 * Acceptance Test
   - Given: User is on ‘Travel Search Page’ or ‘User Travel Page’
@@ -195,7 +195,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - Then: User move to ‘Travel Schedule Detail Page’ of corresponding plan.
 * Excpetions
 
-### Feature 8. Fork other people’s plan
+### Feature 18. Fork other people’s plan
 * Scenario: User want to store, and edit other people’s plan
 * Acceptance Test
   - Given: User is on the ‘Travel Schedule Detail Page’ of other people’s plan
