@@ -210,8 +210,15 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 
 
 # User Interface Requirements
-##Story Board
+## Story Board
 ![Story Board](https://user-images.githubusercontent.com/44163510/66252330-411be000-e795-11e9-8a85-f89ead5532bf.png) 
 
 - All page can go to `Login Page` when click the logout button
 - All page except login page can go to `Recent schedule page when click the top left icon button
+
+## Pages
+![Login Page](https://user-images.githubusercontent.com/44163510/66252372-c56e6300-e795-11e9-9a47-a71507edf296.png)
+
+- The world map is moved toward right side repeatedly.
+- When a user clicks `Sign up`, this page would ask the user `email`, `password`, `nickname`.
+- Login feature connected with social service like Google+, Facebook will be added.
