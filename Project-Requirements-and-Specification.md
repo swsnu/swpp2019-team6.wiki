@@ -15,7 +15,7 @@ In General, people who wants to make a readable trip plan alone or together, and
 Specifically, we expect people who already have plan roughly, who wants to make a readable trip plan with a simple block design. Also who wants to share and edit trip plan easily with fellow travelers can use this site. People who don’t have rough plan can also make a plan by searching, and forking other people’s plan. 
 
 # Competitive Landscape
-There are several apps related to making trip plans. Triple, Travel Note, TripAdvisor are those.
+There are several apps related to making trip plans. Triple, Travel Note, TripAdvisor are some of them.
 
 * Triple
   - Platform for overall trip-planning providing trip-related information(flight, hotels, spots) with practical ones like currency, language of the target city additionally.
@@ -160,7 +160,15 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions:
   - When the user types in an id that doesn’t exist, then no results will be suggested for user account.
 
-### Feature 15. Searching for plan (Sprint 5)
+### Feature 15. Change visibility of existing plan (Sprint 5)
+* Scenario: A user wants to change visibility of the plan from private to public or vice versa
+* Acceptance Test:
+  - Given: A user is at ‘plan’ tab of the schedule page.
+  - When: A user clicks ‘Setting’ button on the top of the schedule page. 
+  - Then: A user moves to ‘Setting’ tab, being able to change the visibility feature of the plan.
+* Exceptions:
+
+### Feature 16. Searching for plan (Sprint 5)
 * Scenario: A user wants to search for the other people’s plan
 * Acceptance Test
   - Given: Logined user on some page (all pages have search tab)
@@ -176,7 +184,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions
   - When a user click search icon without putting keyword on search tab, then the user will see a plans with a highest popularity.
 
-### Feature 16. Searching for a User (Sprint 6)
+### Feature 17. Searching for a User (Sprint 6)
 * Scenario: A user wants to search for other user who have interesting travel plans
 * Acceptance Test
   - Given: Logined user on some page (all pages have search tab)
@@ -187,7 +195,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Exceptions
   - When the search keyword is not appropriate, then there can be no user on the list of preview, just places.
 
-### Feature 17. Watching other people’s plan (Sprint 6)
+### Feature 18. Watching other people’s plan (Sprint 6)
 * Scenario: A user wants to watch other people’s plan with detail
 * Acceptance Test
   - Given: User is on _travel search page(page 4)_ or _user travel page(page 3)_
@@ -195,7 +203,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - Then: User move to _travel schedule detail page(page 6)_ of corresponding plan.
 * Excpetions
 
-### Feature 18. Fork other people’s plan (Sprint 6)
+### Feature 19. Fork other people’s plan (Sprint 6)
 * Scenario: User want to store, and edit other people’s plan
 * Acceptance Test
   - Given: User is on the _travel schedule detail page(page 6)_ of other people’s plan
