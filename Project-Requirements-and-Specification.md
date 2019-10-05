@@ -13,7 +13,10 @@ You don’t have to use multiple apps or different environments to arrange all t
 content
 
 # Competitive Landscape
-content
+In General, people who wants to make a readable trip plan alone or together, and keep own travel diary while traveling will use this site.
+
+Specifically, we expect people who already have plan roughly, who wants to make a readable trip plan with a simple block design. Also who wants to share and edit trip plan easily with fellow travelers can use this site. People who don’t have rough plan can also make a plan by searching, and forking other people’s plan. 
+
 
 # User Stories
 ### Feature 1. Logging in (Example)
