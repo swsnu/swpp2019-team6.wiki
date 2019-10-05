@@ -29,5 +29,45 @@ Specifically, we expect people who already have plan roughly, who wants to make 
   - If the user gives wrong email or password, login fails and the user stays on the _login page_.
   - If the user tries to access service pages that needs login typing url manually, the user is redirected to _login page_.
 
+### Feature 5. Searching for plan
+* Feature: Search for the plan 
+* Scenario: A user wants to search for the other people’s plan
+* Acceptance Test
+- Given: Logined user on some page (all pages have search tab)
+- When: User put the search keyword on the search tab, and click the search icon
+- Then: User move to ‘Travel Search Page’ with list of preview of other people’s travel plan, or post which is sorted by correlation, time and popularity
+* Exception: When user click search icon without putting keyword on search tab, user will see a plans with a highest popularity.
+
+### Feature 6. Searching for a User
+* Feature: Search for the user
+* Scenario: A user wants to search for other user who have interesting travel plans
+* Acceptance Test
+- Given: Logined user on some page (all pages have search tab)
+- When: User put the search keyword
+- Then: User can see a search preview just below the search tab
+- When: User click other user among the list of preview
+- Then: User move to ‘User Travel Page’ of choosed user, with list of plan previews
+* Exception: When the search keyword is not appropriate, there can be no user on the list of preview, just places.
+
+### Feature 7. Watching other people’s plan
+* Feature: Watch other people’s travel schedule detail.
+* Scenario: A user wants to watch other people’s plan with detail
+* Acceptance Test
+- Given: User is on ‘Travel Search Page’ or ‘User Travel Page’
+- When: User click the preview of plan among the list
+- Then: User move to ‘Travel Schedule Detail Page’ of correspond plan.
+* Excpetion: 
+
+### Feature 8. Fork other people’s plan
+* Feature: Fork other people’s plan to my travel page
+* Scenario: User want to store, and edit other people’s plan
+* Acceptance Test
+- Given: User is on the ‘Travel Schedule Detail Page’ of other people’s plan
+- When: User click the ‘Fork’ button
+- Then: Corresponding plan will forked, so that user can watch it on ‘My Travel Page’. There would be no page move for the fork.
+* Exception: It can be the plan, which is already forked by the user. 
+
+
+
 # User Interface Requirements
 content
