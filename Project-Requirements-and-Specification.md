@@ -35,7 +35,14 @@ Specifically, we expect people who already have plan roughly, who wants to make 
 * Acceptance Test
   - Given: Logined user on some page (all pages have search tab)
   - When: User put the search keyword on the search tab, and click the search icon
-  - Then: User move to ‘Travel Search Page’ with list of preview of other people’s travel plan, or post which is sorted by correlation, time and popularity
+  - Then: User move to ‘Travel Search Page’ with list of preview of other people’s travel plan or post, which is sorted by correlation with keyword, recentness and popularity
+* Acceptance Test
+  - Given: Logined user on some page (all pages have search tab)
+  - When: User put the search keyword
+  - Then: User can see a search preview just below the search tab
+  - When: User click ‘tag of the plan’ among the list of preview
+  - Then: User move to ‘Travel Search Page’ with list of preview of other people’s travel plan or post, which is sorted by correlation with keyword, recentness and popularity
+
 * Exception: When user click search icon without putting keyword on search tab, user will see a plans with a highest popularity.
 
 ### Feature 6. Searching for a User
