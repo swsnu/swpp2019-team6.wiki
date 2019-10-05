@@ -5,7 +5,8 @@ _Requirments and Specification Document_
 * Rev. 1.0 2019-10-06 - initial version
 
 # Project Abstract
-content
+  **Triplannet** is a service that helps users to organize, search, and share plans for a trip. Our service provides a simple drag and drop UI when users build plans, and this can reduce users’ inconvenience greatly. Users don’t have to tackle with typing schedules using their small mobile devices, instead they can work with PC and edit small details with their phone. Of course, our consistent, simple UI for any devices will make it quick and convenient for users to build and read trip plans anytime, anywhere. In addition to providing such a power planner, users can share and edit plans with fellow travelers. Users can add their friends as collaborators, discuss and build their plan together. They can even share trip plans with people over the world, as **Triplannet** provides a community for travel lovers where they can share their successful trip plans. Users don’t have to make a trip plan from scratch. Instead, they may find a popular plan for a specific region or mood in our community, copy it and edit the plan to match his or her own taste. Our recommendation algorithm helps users to find plans that match users’ keyword. Users can also use our service like a blog posting, as **Triplannet** allows users to attach descriptions and photos to their plan.
+  You don’t have to use multiple apps or different environments to arrange all the things regarding a single trip. **JUST USE Triplannet!**
 
 # Customer
 content
