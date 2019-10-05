@@ -45,7 +45,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Scenario: A user wants to sign up for Tripplannet service as a new user. 
 * Acceptance Test:
    - Given: A user is at main _login page(page 1)_
-   - When: A user clicks ‘Sign up’ button at the _login page(page 1) _
+   - When: A user clicks ‘Sign up’ button at the _login page(page 1)_
    - Then: A users moves to _‘Sign up’ page_(to be added).
 * Exceptions:
 
