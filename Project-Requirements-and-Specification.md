@@ -32,6 +32,23 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - Too complicated app with too much features, which is not suitable for the users trying to making plans only.
 
 # User Stories
+### Feature N. Accessing to main page
+* Scenario: A user wants to main page to start the Tripplannet service
+* Acceptance Test:
+   - Given: A user open the web browser connected on internet
+   - When: A user types ‘www.triplannet.com’ (to be fixed later) and presses enter key.
+   - Then: Tripplannet’s start page(page 2) shows up. 
+* Exceptions:
+   - The server for Tripplannet does not work for some reasons
+
+### Feature N. Sign up for a new account
+* Scenario: A user wants to sign up for Tripplannet service as a new user. 
+* Acceptance Test:
+   - Given: A user is at main login page(page 1)
+   - When: A user clicks ‘Sign up’ button at the login page(page 1) 
+   - Then: A users moves to ‘Sign up’ page(to be added) Tripplannet’s start page(page 2) shows up. 
+* Exceptions:
+
 ### Feature 1. Logging in (Example)
 * Scenario: A user wants to log in to Triplannet website, as Triplannet service requires all users to login.
 * Acceptance Test:
