@@ -258,5 +258,9 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 - User can search collaborator of schedule. Collaborator could get some authority of the schedule. When user search the user id, the recommended user id will be listed.
 - When user set the schedule to `private`, the schedule will be shown only maintainer.
 
-
+## TODOlist of User Interface
+1. User Setting Page
+  - User can be update their thumbnail, nickname, password.
+2. Fork Page
+  - The fork management page might be need for forked user.
 
