@@ -37,50 +37,50 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Acceptance Test:
    - Given: A user open the web browser connected on internet
    - When: A user types ‘www.triplannet.com’ (to be fixed later) and presses enter key.
-   - Then: Tripplannet’s start page(page 2) shows up. 
+   - Then: Tripplannet’s _login page(page 1)_ shows up. 
 * Exceptions:
    - The server for Tripplannet does not work for some reasons
 
 ### Feature 2. Sign up for a new account (Sprint 2)
 * Scenario: A user wants to sign up for Tripplannet service as a new user. 
 * Acceptance Test:
-   - Given: A user is at main login page(page 1)
-   - When: A user clicks ‘Sign up’ button at the login page(page 1) 
-   - Then: A users moves to ‘Sign up’ page(to be added) Tripplannet’s start page(page 2) shows up. 
+   - Given: A user is at main _login page(page 1)_
+   - When: A user clicks ‘Sign up’ button at the _login page(page 1) _
+   - Then: A users moves to _‘Sign up’ page_(to be added).
 * Exceptions:
 
 ### Feature 3. Logging in (Sprint 2)
 * Scenario: A user wants to log in to Triplannet website, as Triplannet service requires all users to login.
 * Acceptance Test:
-  - Given: The user is not logged in and is on the _login page(1)_.
+  - Given: The user is not logged in and is on the _login page(page 1)_.
   - When: The user fills in email and password and presses submit button
-  - Then: Login succeeds, and the user is redirected to the _explore page(2)_.
+  - Then: Login succeeds, and the user is redirected to the _explore page(page 2)_.
 * Exceptions:
-  - When the user gives wrong email or password, then login fails and the user stays on the _login page_.
-  - When the user tries to access service pages that needs login typing url manually, then the user is redirected to _login page_.
+  - When the user gives wrong email or password, then login fails and the user stays on the _login page(page 1)_.
+  - When the user tries to access service pages that needs login typing url manually, then the user is redirected to _login page(page 1)_.
 
 ### Feature 4. Creating a new plan (Sprint 2)
 * Scenario: A user wants to make a new plan using our service.
 * Acceptance test:
-  - Given: The user is logged in and on my travel page(2)
+  - Given: The user is logged in and on my _travel page(page 2)_
   - When: The user clicks ‘create a custom plan’ button
-  - Then: The user is redirected to create travel schedule page(5).
+  - Then: The user is redirected to create _travel schedule page(page 5)_.
 * Exceptions:
-  - When the user is logged out in another tab, then the user is redirected to the login page(1).
+  - When the user is logged out in another tab, then the user is redirected to the _login page(page 1)_.
 
 ### Feature 5. Editing an existing plan (sprint 3)
 * Scenario: A user wants to edit an existing plan.
 * Acceptance test:
-  - Given: The user is on travel schedule detail page(6), and the user is the author of the plan.
+  - Given: The user is on _travel schedule detail page(page 6)_, and the user is the author of the plan.
   - When: The user clicks ‘Edit’ button on the top block of the plan.
-  - Then: The user is redirected to create travel schedule page(5), which includes items and settings for existing plan.
+  - Then: The user is redirected to _create travel schedule page(page 5)_, which includes items and settings for existing plan.
 * Exceptions:
   - When the user is not the author of the plan, then ‘Edit’ button is disabled.
 
 ### Feature 6. Setting an travel period(sprint 3)
 * Scenario: A user wants to set the period of a trip when making a plan for it.
 * Acceptance test:
-  - Given: The user is on travel settings page(7).
+  - Given: The user is on _travel settings page(page 7)_.
   - When: The user clicks ‘Edit’ button on the box at top, changes ‘period’ value on the pop-up box and press ‘confirm’.
   - Then: The value of a header box for each day is changed according to new travel period setting.
 * Exceptions:
@@ -90,7 +90,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 ### Feature 7. Adding an item to the plan(sprint 3)
 * Scenario: A user wants to add a new item to the plan.
 * Acceptance test:
-  - Given: The user is on create travel schedule page(5).
+  - Given: The user is on _create travel schedule page(page 5)_.
   - When: The user drag and drops an icon below the page to somewhere in the schedule.
   - Then: The icon converts to to block and occupies one line of a plan at the location where it was dropped. The type of a block is decided by what kind of an icon the user dropped.
 * Exceptions:
@@ -99,7 +99,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 ### Feature 8. Deleting an item from the plan (Sprint 3)
 * Scenario: A user wants to delete an item from the plan.
 * Acceptance test:
-  - Given: The user is on create travel schedule page(5).
+  - Given: The user is on _create travel schedule page(page 5)_.
   - When: The user drag and drops an item block to the trash can below the page.
   - Then: The user is alerted with a pop-up, and if the user presses ‘confirm’ the block is delete from the schedule.
 * Exceptions:
@@ -109,7 +109,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 ### Feature 9. Rearranging the order of items on schedule (Sprint 4)
 * Scenario: A user wants to change the order of items on schedule.
 * Acceptance test:
-  - Given: The user is on travel schedule page(5) and some items are on the schedule.
+  - Given: The user is on _create travel schedule page(page 5)_ and some items are on the schedule.
   - When: The user drag and drops the item to the location that the user wants the item to be located.
   - Then: The location of the item is moved to where it was dropped, and other items are pushed accordingly.
 * Exceptions:
@@ -118,7 +118,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 ### Feature 10. Changing the title of an item block (Sprint 4)
 * Scenario: A user wants to change the title of an item block
 * Acceptance test:
-  - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
+  - Given: The user is on _create travel schedule page(page 5)_ and a target item block is on the schedule.
   - When: The user clicks the title of an item block and types in the title the user wants.
   - Then: The title of the item changes as the user typed in.
 * Exceptions:
@@ -127,7 +127,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 ### Feature 11. Adding a location information to an item block (Sprint 4)
 * Scenario: A user wants to add a location information to an item block.
 * Acceptance test:
-  - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
+  - Given: The user is on _create travel schedule page(page 5)_ and a target item block is on the schedule.
   - When: The user clicks ‘Map’ button of the item block and types in location name that user is planning to visit in a search box. The search box is connected to Google Maps service and provides google map search. The user clicks the exact place he or she was searching for.
   - Then: The location information and nearby map for the location is added to the item block.
 * Exceptions:
@@ -137,7 +137,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 ### Feature 12. Adding a memo to an item block (Sprint 4)
 * Scenario: A user wants to add a memo to an item block.
 * Acceptance test:
-  - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
+  - Given: The user is on _create travel schedule page(page 5)_ and a target item block is on the schedule.
   - When: The user clicks ‘Memo’ button of the item block, types in some text on the pop-up, and clicks ‘confirm’.
   - Then: The memo is added to the item block.
 * Exceptions:
@@ -146,7 +146,7 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 ### Feature 13. Adding pictures to an item block (Sprint 4)
 * Scenario: A user wants to add pictures to an item block.
 * Acceptance test:
-  - Given: The user is on travel schedule page(5) and a target item block is on the schedule.
+  - Given: The user is on _create travel schedule page(page 5)_ and a target item block is on the schedule.
   - When: The user clicks ‘Picture’ button of the item block, attaches pictures on the pop-up, and clicks ‘confirm’.
   - Then: The pictures is added to the item block.
 * Exceptions:
@@ -154,9 +154,9 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 
 ### Feature 14. Adding collaborators (Sprint 5)
 * Scenario: A user wants to add collaborators for a specific schedule.
-  - Given: The user is on travel settings page(7), and will-be collaborators is signed up for Triplannet.
+  - Given: The user is on _travel settings page(page 7)_, and will-be collaborators is signed up for Triplannet.
   - When: The user types in the id of a will-be collaborator, and clicks the exact account he or she was looking for.
-  - Then: The user will be alerted with a message ‘add ~~~ as a collaborator’, clicks ‘confirm’ button, and then the added user would have authority to edit this schedule. This schedule will also be showed in my travel page(2) of collaborators.
+  - Then: The user will be alerted with a message ‘add ~~~ as a collaborator’, clicks ‘confirm’ button, and then the added user would have authority to edit this schedule. This schedule will also be showed in _my travel page(page 2)_ of collaborators.
 * Exceptions:
   - When the user types in an id that doesn’t exist, then no results will be suggested for user account.
 
@@ -165,13 +165,13 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
 * Acceptance Test
   - Given: Logined user on some page (all pages have search tab)
   - When: User put the search keyword on the search tab, and click the search icon
-  - Then: User move to ‘Travel Search Page’ with list of preview of other people’s travel plan or post, which is sorted by correlation with keyword, recentness and popularity
+  - Then: User move to _travel search page(page 4)_ with list of preview of other people’s travel plan or post, which is sorted by correlation with keyword, recentness and popularity
 * Acceptance Test
   - Given: Logined user on some page (all pages have search tab)
   - When: User put the search keyword
   - Then: User can see a search preview just below the search tab
   - When: User click ‘tag of the plan’ among the list of preview
-  - Then: User move to ‘Travel Search Page’ with list of preview of other people’s travel plan or post, which is sorted by correlation with keyword, recentness and popularity
+  - Then: User move to _travel search page(page 4)_ with list of preview of other people’s travel plan or post, which is sorted by correlation with keyword, recentness and popularity
 
 * Exceptions
   - When a user click search icon without putting keyword on search tab, then the user will see a plans with a highest popularity.
@@ -183,31 +183,32 @@ There are several apps related to making trip plans. Triple, Travel Note, TripAd
   - When: User put the search keyword
   - Then: User can see a search preview just below the search tab
   - When: User click other user among the list of preview
-  - Then: User move to ‘User Travel Page’ of chosen user, with list of plan previews
+  - Then: User move to _user travel page(page 3)_ of chosen user, with list of plan previews
 * Exceptions
   - When the search keyword is not appropriate, then there can be no user on the list of preview, just places.
 
 ### Feature 17. Watching other people’s plan (Sprint 6)
 * Scenario: A user wants to watch other people’s plan with detail
 * Acceptance Test
-  - Given: User is on ‘Travel Search Page’ or ‘User Travel Page’
+  - Given: User is on _travel search page(page 4)_ or _user travel page(page 3)_
   - When: User click the preview of plan among the list
-  - Then: User move to ‘Travel Schedule Detail Page’ of corresponding plan.
+  - Then: User move to _travel schedule detail page(page 6)_ of corresponding plan.
 * Excpetions
 
 ### Feature 18. Fork other people’s plan (Sprint 6)
 * Scenario: User want to store, and edit other people’s plan
 * Acceptance Test
-  - Given: User is on the ‘Travel Schedule Detail Page’ of other people’s plan
+  - Given: User is on the _travel schedule detail page(page 6)_ of other people’s plan
   - When: User click the ‘Fork’ button
-  - Then: Corresponding plan will forked, so that user can watch it on ‘My Travel Page’. There would be no page move for the fork.
+  - Then: Corresponding plan will forked, so that user can watch it on _my travel page(page 2)_. There would be no page move for the fork.
 * Exceptions
   - When the user click the 'Fork' button for plan which is already forked, then alert "already forked". 
 
 ### User stories to be expanded for future sprints
 - When more than 2 users edit the same plan at the same time
 - When a user writes a comment for other users' plans
-
+- when a user is on other user’s _user travel page(page 3)_
+- when a user tries to change his or her user information
 
 # User Interface Requirements
 ## Story Board
