@@ -33,19 +33,138 @@
     - `signUpButtonHandler()`
       - Request new user information  to backend, get user hash key
       - Redirect to login page when signUp is succeeded.
+    - `cancelButton Handler()`
+      - Redirect to Login page.
 
-3. My Schedule Profile
+3. My Travel Schedule
+    - `travelSchedules`
+      - `this.state.travelSchedules` keeps save all schedules registered the user.
+      - All contents should contain a title, a period, number of likes, description, image link, is_forked. 
+    - `clickScheduleDetailHandler()`
+      - This method will be called when a user click a travel block.
+      - Move to travel detail page.
+    - `clickEditScheduleHandler()`
+      - This method will be called when a user clicks `Edit Button`.
+      - Move to edit travel schedule page.
+    - `clickDeleteScheduleHandler()`
+      - This method will be called when a user clicks `Delete Button`.
+      - Delete the schedule after `window.confirm` the action. 
+    - `clickScheduleSettingHandler()`
+      - This method will be called when a user clicks `Setting Button`.
+      - Move to travel setting page.
+    - `clickCreateScheduleHandler()`
+      - This method will be called when a user clicks `Create Button`.
+      - Move to create travel page.
+    - `getMoreSchedule()`
+      - This method will be called when a user scroll down until the end of the page.
+      - Request more travel schedules and append some schedules to `this.state.travelSchedules`
 4. User Schedule Profile
+    - `travelSchedules`
+      - `this.state.travelSchedules` keeps save all schedules registered the user.
+      - All contents should contain a title, a period, number of likes, description, image link. 
+    - `clickScheduleDetailHandler()`
+      - This method will be called when a user click a travel block.
+      - Move to travel detail page.
+    - `getMoreSchedule()`
+      - This method will be called when a user scroll down until the end of the page.
+      - Request more travel schedules and append some schedules to `this.state.travelSchedules`
 5. Create Schedule
+    - `Title`, `Summary`, `Description`
+      - Text data that a user writes
+    - `Period`
+      - Travel period that contains year, month, day
+    - `Tags`
+      - Several tags started with '#'
+    - `Travel Blocks`
+      - All travel block data, title, description, period ...
+    - `clickSubmitHandler()`
+      - This method will be called when a user clicks `Submit button`.
+      - Create a new travel schedule and redirect to travel detail page.
 6. Edit Schedule
+    - same as `Create Schedule` page, but initial state value would be travel information.
 7. Travel Schedule Detail
+    - `Title`, `Summary`, `Description`
+      - Text data that a user writes
+    - `Period`
+      - Travel period that contains year, month, day
+    - `Tags`
+      - Several tags started with '#'
+    - `Travel Blocks`
+      - All travel block data, title, description, period ...
+    - `Comments`
+      - All comments related to a travel schedule
+    - `newComment`
+      - A comment that a user writes
+    - `Likes`, `DisLikes`
+      - Integer value of `likes`, `dislikes` numbers
+    - `commentHandler()`
+      - This method will be called when a user clicks `Comment button`.
+      - Create a new comment  to travel detail page.
+    - `clickLikeHandler()`
+      - This method will be called when a user clicks `LIKE`.
+      - The likes number of the travel will be added.
+    - `clickDislikeHandler()`
+      - This method will be called when a user clicks `DISLIKE`.
+      - The dislikes number of the travel will be added.
+    - `clickForkHandler()`
+      - This method will be called when a user clicks `Fork button`.
+      - The travel schedule will be cloned to a user space.
+    - `clickScheduleHandler()`
+      - This method will be called when a user click `Travel Block`.
+      - Redirect to some recommended travel detail page. 
 8. Schedule Setting
+    - `collaborators`
+      - The list of collaborators of the travel schedule.
+    - `authorization`
+      - `Private` or `Public`
+    - `allowComment`
+      - T/F
+    - `clickSubmitHandler()`
+      - This method will be called when a user clicks `Submit Button`.
+      - Submit changed the settings of the schedule.
+    - `searchCollaborator(string)`
+      - This method will be called when a user clicks `Search Button`.
+      - The recommended username will be served.
+    
 9. Header
+    - `clickIconHandler()`
+      - This method will be called when a user clicks `Icon`.
+      - Redirect to Recent Schedule page.
+    - `logoutHandler()`
+      - This method will be called when a user clicks `Logout Button`.
+      - Break the session and redirect to login page.
 10. Search Tab
+    - `query`
+      - Search query
+    - `onChangeHandler()`
+      - This method will be called when a user writes some queries.
+      - Matching username or tags will be expanded under the query.
+    - `clickSearchHandler()`
+      - This method will be called when a user clicks `Search Button`.
+      - Show the results of query with `Search Schedule` page.
 11. Recent Schedule
+    - `popularTravel`, `recentTravel`
+      - Travel Schedule lists.
+    - `clickScheduleDetailHandler()`
+      - This method will be called when a user clicks a travel block.
+      - Move to travel detail page.
+    - `getMoreSchedule()`
+      - This method will be called when a user scroll down until the end of the page.
+      - Request more travel schedules and append some schedules to `recentTravel`
 12. Search Schedule
+    - Same as `Recent Schedule` with specific data
 13. User Profile
-14. 400, 404, 500 Error
+    - `thumbnail`, `status`
+      - Custom image, status  that represent the user.
+    - `password`, `password confirm`
+      - Password information to be edited.
+    - `clickSubmitHandler()`
+      - This method will be called when a user clicks `Submit Button`.
+      - Submit changed the user profile.
+14. 400, 404, 500 Error Page
+    - `clickLoginHandler()`
+      - This method will be called when a user clicks `Login Button`.
+      - Redirect to Login page.
 
 ### Components
 1. Calender
