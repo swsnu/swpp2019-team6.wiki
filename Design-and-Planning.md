@@ -295,3 +295,8 @@ This explains about ER diagram cardinality.
 
 ### Fronted Relations
 ![frontend relation 1](https://user-images.githubusercontent.com/44163510/67136723-7d574200-f265-11e9-82bb-64fd769c8a87.png)
+![frontend relation 2](https://user-images.githubusercontent.com/44163510/67136885-3159cc80-f268-11e9-9d31-023b96416158.png)
+
+- Above halven picture is about frontend relations.
+- Dotted lines are container relatoins.
+- Solid lines are relations between containers and others.
