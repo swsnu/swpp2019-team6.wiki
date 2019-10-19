@@ -333,14 +333,14 @@ Every members will challenge to implement both backend and frontend. All issues 
 
 | Model   | Feature            | Time | Sprint | Assignee | Challenge |
 |---------|--------------------|------|--------|----------|-----------|
-| User    | handle login       | 2    | 3      | Jang     |           |
-| Travel  | travel information | 2    | 3      | Han      |           |
-| Comment | comment on travel  | 2    | 3      | Suh      |           |
-| place   | POI data           | 2    | 3      | Hwang    |           |
+| User    | handle login       | 2d    | 3      | Jang     |           |
+| Travel  | travel information | 3d    | 3      | Han      |           |
+| Comment | comment on travel  | 2d    | 3      | Suh      |           |
+| place   | POI data           | 2d    | 3      | Hwang    |           |
 
 ### Backend Service
 | Service         | Feature                            | Time | Sprint | Assignee | Challenge                                          |
 |-----------------|------------------------------------|------|--------|----------|----------------------------------------------------|
-| Search          | select travel matching query       | 4    | 4,5    | Han      | The most time consuming feature                    |
-| ML feature      | sentence2vector                    | 6    | 4,5    | Jang     | Would inference model be fast? Add ml model metric |
-| Google Maps API | connect the service and google API | 3    | 3,4    | Hwang    |                                                    |
+| Search          | select travel matching query       | 4d    | 4,5    | Han      | The most time consuming feature                    |
+| ML feature      | sentence2vector                    | 6d    | 4,5    | Jang     | Would inference model be fast? Add ml model metric |
+| Google Maps API | connect the service and google API | 3d    | 3,4    | Hwang    |                                                    |
