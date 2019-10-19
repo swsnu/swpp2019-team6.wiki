@@ -184,7 +184,7 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
       - Redirect to Login page.
 
 ### Components
-1. Calender
+1. Calendar
     - `nextYearHandler()`
       - Component shows next year page
     - `nextMonthHandler()`
