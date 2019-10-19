@@ -1,6 +1,8 @@
 # System Architecture
 ![System Architecture](https://user-images.githubusercontent.com/37146511/67139909-434f6580-f290-11e9-9bc3-233204f7ef9a.png)
 
+This is the simple MVC structure of Triplannet. View will be implemented using React, and model using Django. The view and the model will communicate with JSON form.
+
 # Design Details
 
 ## Model
