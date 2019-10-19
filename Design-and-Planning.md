@@ -352,3 +352,22 @@ Every members will challenge to implement both backend and frontend. All issues 
 | Search          | select travel matching query       | 4d    | 4,5    | Han      | The most time consuming feature                    |
 | ML feature      | sentence2vector                    | 6d    | 4,5    | Jang     | Would inference model be fast? Add ml model metric |
 | Google Maps API | connect the service and google API | 3d    | 3,4    | Hwang    |                                                    |
+
+
+
+## Testing plan
+### Unit testing
+We need to test for both frontend and backend. All components and modules need to be tested. 
+For the frontend, we use React and Redux, so we will use Jest and Enzyme for framework. We will use Mock and Spy for components with externel depedency.
+For the backend, we use Django, so we will use Django’s TestCase class which is based on Python unittest.
+
+### Functional testing
+We will test all RESTful APIs. Test will check wheter APIs give appropriate response, or do appropriate action.
+For the frontend, we will use Jest and Enzyme for testing APIs used by React and Redux.
+For the backend, we will use Django’s TestCase class which is based on Python unittest.
+
+### Acceptance & Integration Testing
+For the accpetance test, we have to check whether desired changes are maded when some event occurs. We will use Jest and Enzyme for the testing.
+For the integration test, we will use Travis CI. 
+
+
