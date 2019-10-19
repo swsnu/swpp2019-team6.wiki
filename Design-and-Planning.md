@@ -370,4 +370,5 @@ For the backend, we will use Django’s TestCase class which is based on Python 
 For the accpetance test, we have to check whether desired changes are maded when some event occurs. We will use Jest and Enzyme for the testing.
 For the integration test, we will use Travis CI. 
 
-
+### Testing goal
+Our goal is to achieve above 90% of test coverage, with appropriate tests.
