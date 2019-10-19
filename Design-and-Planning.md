@@ -2,12 +2,13 @@
 
 ## Model
 
-Here is ER diagram of our model design
+Here is ER diagram of our django model design
 ![SWPP - ER diagram](https://user-images.githubusercontent.com/48465250/67136564-e38e9580-f262-11e9-9111-cd760586af49.png)
 
-This explains about ER diagram cardinality.
-<img width="787" alt="ER Cardinality" src="https://user-images.githubusercontent.com/48465250/67136645-12f1d200-f264-11e9-9562-adc01aa99c3a.png">
+This explains about ER diagram cardinality which I use in diagram.
+<img width="400" alt="ER Cardinality" src="https://user-images.githubusercontent.com/48465250/67136645-12f1d200-f264-11e9-9562-adc01aa99c3a.png">
 
+This ER diagram would implemented by django in our service. User and Schedule can have many-to-many relation, because we can have many collaborator for one schedule. So I add additional mapping entity to represent it.
 
 # Design Details
 ## Frontend Design
