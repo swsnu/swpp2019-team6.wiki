@@ -168,17 +168,114 @@
 
 ### Components
 1. Calender
-2. ScheduleHeader
-2. ScheduleList
+    - `nextYearHandler()`
+      - Component shows next year page
+    - `nextMonthHandler()`
+      - Component shows next month page
+    - `clickDatetimeHandler()`
+      - Component changes the required datetime.
+2. TravelOverviewBlock
+    - `clickTravelHandler()`
+      - Redirect to travel detail page.
+    - `clickEditScheduleHandler()`
+      - This method will be called when a user clicks `Edit Button`.
+      - Move to edit travel schedule page.
+    - `clickDeleteScheduleHandler()`
+      - This method will be called when a user clicks `Delete Button`.
+      - Delete the schedule after `window.confirm` the action. 
+    - `clickScheduleSettingHandler()`
+      - This method will be called when a user clicks `Setting Button`.
+      - Move to travel setting page.
 3. TravelHeaderBlockView, TravelHeaderBlockEdit
+    - `clickSubmitHandler()`
+      - This method will be called when a user clicks `Submit Button`.
+      - Submit changed items.
 4. TravelDayBlockView, TravelDayBlockEdit
+    - `clickSubmitHandler()`
+      - This method will be called when a user clicks `Submit Button`.
+      - Submit changed items.
+    - `clickSpreadHandler()`
+      - This method will be called when a user clicks `Spread Button`(shape of inverted traingle).
+      - show or hide the all units of this travel day block.
+    
 5. TravelUnitBlockView, TravelUnitBlockEdit
-6. TravelOverviewBlock
-7. UserProfile
+    - `clickSubmitHandler()`
+      - This method will be called when a user clicks `Submit Button`.
+      - Submit changed items.
+    - `clickSearchHandler()`
+      - This method will be called when a user clicks `Search Button`.
+      - Return recommended places list(through Google Maps API)
+    - `clickCalenderHandler()`
+      - This method will be called when a user clicks a time period window.
+      - Show the calendar window to select the period of the unit.
+    - `clickTravelIconHandler()`
+      - This method will be called when a user clicks `Icon`.
+      - Span the Icon block to choose representatative icon of the unit.
+6. UserProfile
+    - `clickEditHandler()`
+      - This method will be called when a user clicks `Edit Button`.
+      - Redirect to User Profile page.
+
 
 ### Reducers(with actions)
 1. User
-2. Schedule
+    - `getUser()`
+      - get a user profile like status, thumbnail, etc.
+    - `login()`
+      - post login to server with given username and password.
+    - `logout()`
+      - logout the currently logged in user.
+    - `signUp()`
+      - post a new user to backend with username, password, nickname.
+    - `isLoggedIn()`
+      - request the logged in session is valid.
+    - `setUserSessionStorage()`
+      - store the user at user's sessionStorage.
+    - `getUserSessionStorage()`
+      - get the stored user from sessionStorage.
+    - `setUserProfile()`
+      - request the edited profile of user.
+    - `setUserPassword()`
+      - request the changed password of user.
+    - `searchUser()`
+      - request recommended user list given user string.
+2. Travel
+    - `getTravel()`
+      - get each travel information
+    - `setTravel()`
+      - set edited travel information.
+    - `deleteTravel()`
+      - delete specific travel.
+    - `getDefaultTravel()`
+      - get default travel list to show recent travel page.
+    - `searchTravel()`
+      - search travel query and get `popular travel` and `recent travel`.
+    - `getUserTravel()`
+      - get some travels that the user registered.
+    - `getScrollDownTravel()`
+      - When scroll down some pages, more travel data will be served.
+      - get additional travel list with pipeline and offset.
+    - `forkTravel()`
+      - clone the travel to the user.
+    - `getRecommendTravel()`
+      - request recommended travel with given travel(machine learning feature).
+    - `likeToggle()`
+      - change like status.
+    - `dislikeToggle()`
+      - change dislike status.
 3. Place
+    - `getPlace()`
+      - get each travel information
+    - `searchPlace()`
+      - request recommend place list given place query.
+    - `getAddress()`
+      - request address with given the place.
 4. Comment
-5. TravelBlock
+    - `getComments()`
+      - request all comments related to the travel.
+    - `postComment()`
+      - post a new comment.
+    - `deleteComment()`
+      - delete my comment.
+    - `editComment()`
+      - edit my comment.
