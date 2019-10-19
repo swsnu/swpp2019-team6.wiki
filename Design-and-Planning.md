@@ -342,7 +342,7 @@ Every members will challenge to implement both backend and frontend. All issues 
 | Search         | map user and travel within query | 3d   | 4,5    | Han      | Test execution time                    |
 | Header         | common page                      | 1d   | 3      | Hwang    |                                        |
 | User Profile   | change user info                 | 1d   | 4      | Jang     |                                        |
-| Travel Setting | change travel settint            | 1d   | 4      | Jang     |                                        |
+| Travel Setting | change travel setting            | 1d   | 4      | Jang     |                                        |
 | Error Page     | 400, 500 errors                  | 1d   | 5      | Suh      |                                        |
 
 
