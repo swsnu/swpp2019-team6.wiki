@@ -1,3 +1,5 @@
+##
+![SWPP - ER diagram](https://user-images.githubusercontent.com/48465250/67136564-e38e9580-f262-11e9-9111-cd760586af49.png)
 
 # Design Details
 ## Frontend Design
