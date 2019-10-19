@@ -12,6 +12,9 @@ This explains about ER diagram cardinality.
 This ER diagram would implemented by django in our service. User and Schedule can have many-to-many relation because we can have many collaborators for one schedule. So I add additional mapping table for collaborators to represent it.
 I also add DL feature at travel table. For the recommendation purpose, we will store embedded vector for each travel plan by using Sentence2Vec model and calculate similarity when we recommend new travel plan.
 
+## View
+![View](https://user-images.githubusercontent.com/37146511/67139532-4a747480-f28c-11e9-8f52-f5f335f49838.png)
+
 
 # Design Details
 ## Frontend Design
