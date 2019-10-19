@@ -482,6 +482,7 @@ For the backend, we use Django, so we will use Django’s TestCase class which i
 
 ### Functional testing
 We will test all RESTful APIs. Test will check wheter APIs give appropriate response, or do appropriate action.
+Also we will test the functions are well working by checking the results or responses for the components
 For the frontend, we will use Jest and Enzyme for testing APIs used by React and Redux.
 For the backend, we will use Django’s TestCase class which is based on Python unittest.
 
