@@ -300,3 +300,10 @@ This explains about ER diagram cardinality.
 - Above halven picture is about frontend relations.
 - Dotted lines are container relations.
 - Solid lines are relations between containers and others.
+
+
+## Implementation Plan
+The purpose of our service is to share my travel plan and manage some detail travel plan with web application. For this purpose the `Create Travel` page and ` Travel Detail` page are the key feature of the service. Behind frontend components and relations `Create Travel` page and ` Travel Detail` page contains lots of components and backend details. We separate these page into small component to implement step by step. Each page and  backend model has its own test module, so try to remove dependency while implement service. 
+Some frontend components are quite similar, for example `My Travel` page and `User Travel` page have same format. We make the common part of these container to one component and try to implement this component early. The first schedule of frontend is to implement `Create Travel` and `Travel Detail` page. The second schedule of frontend is to implement `Search` page, this feature will be challenging because the length of travel plans will be chagned dynamically.
+It is easy to implement frontend components after implement related backend models. All backend models should be implemented earlier than other services, and the model should remain unchanged until the project is over. When the model is fixed, the API will be implemented with reducers in frontend components. 
+Every members will challenge to implement both backend and frontend. All issues and communication should share with issue page and PR page. Below table is feature and assignee of the service. 
