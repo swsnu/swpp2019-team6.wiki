@@ -305,6 +305,10 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
 - Dotted lines are container relations.
 - Solid lines are relations between containers and others.
 
+## Backend Design
+The data exchange between the frontend and the backend using the HTTP protocol consists of the following restful APIs.
+![](https://user-images.githubusercontent.com/47855638/67137963-ed6ec380-f277-11e9-8588-83772d61805f.png)
+
 
 ## Implementation Plan
 The purpose of our service is to share my travel plan and manage some detail travel plan with web application. For this purpose the `Create Travel` page and ` Travel Detail` page are the key feature of the service. Behind frontend components and relations `Create Travel` page and ` Travel Detail` page contains lots of components and backend details. We separate these page into small component to implement step by step. Each page and  backend model has its own test module, so try to remove dependency while implement service. 
