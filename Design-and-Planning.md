@@ -14,7 +14,7 @@ This explains about ER diagram cardinality.
 
 <img width="400" alt="ER Cardinality2" src="https://user-images.githubusercontent.com/48465250/67137848-708f1a00-f276-11e9-971e-093dab001030.png">
 
-This ER diagram would implemented by django in our service. User and Schedule can have many-to-many relation because we can have many collaborators for one schedule. So I add additional mapping table for collaborators to represent it.
+This ER diagram would implemented by django in our service. User and Travel can have many-to-many relation because we can have many collaborators for one schedule. So I add additional mapping table for collaborators to represent it.
 I also add DL feature at travel table. For the recommendation purpose, we will store embedded vector for each travel plan by using Sentence2Vec model and calculate similarity when we recommend new travel plan.
 
 ## Views
@@ -314,7 +314,7 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
 
 ## Backend Design
 The data exchange between the frontend and the backend using the HTTP protocol consists of the following restful APIs.
-![](https://user-images.githubusercontent.com/47855638/67137963-ed6ec380-f277-11e9-8588-83772d61805f.png)
+![](https://user-images.githubusercontent.com/47855638/67140274-05544080-f294-11e9-94fa-e9e514249af0.png)
 
 
 
