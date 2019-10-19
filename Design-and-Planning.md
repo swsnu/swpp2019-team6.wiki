@@ -391,18 +391,28 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
 - Dotted lines are container relations.
 - Solid lines are relations between containers and others.
 
+
 ## Backend Design
 The data exchange between the frontend and the backend using the HTTP protocol consists of the following restful APIs.
 ![](https://user-images.githubusercontent.com/47855638/67140274-05544080-f294-11e9-94fa-e9e514249af0.png)
 
+## Deployment
+### API
+The service will deploy through two servers: backend, frontend. Each server should set https ssl to garantee secure communication between server and client. Our backend consist of django library and the database would be mounted on MySQL engine. The backend server always handle database with the engine and communicate with django models. The server also response several  requests asynchronously, nginx will be applied to server to handle the requests. If the requests would be expected hard with auto-complete search tab function, we can apply gunicon to the backend server to handle this.
 
+### ML Feature
+The application could serve recommendation system within the travel detail page. The pretrained sentence2vec model should always mounted backend server, this might be disadvantages to the server. The server should be managed carefully with memory management tools like supervisord, etc.
+
+### External Service
+When a user create travel data, the place data should be served to the user, and this should be implemented by google maps API.
 
 # Implementation Plan
 The purpose of our service is to share my travel plan and manage some detail travel plan with web application. For this purpose the `Create Travel` page and ` Travel Detail` page are the key feature of the service. Behind frontend components and relations `Create Travel` page and ` Travel Detail` page contains lots of components and backend details. We separate these page into small component to implement step by step. Each page and  backend model has its own test module, so try to remove dependency while implement service. 
 
 Some frontend components are quite similar, for example `My Travel` page and `User Travel` page have same format. We make the common part of these container to one component and try to implement this component early. The first schedule of frontend is to implement `Create Travel` and `Travel Detail` page. The second schedule of frontend is to implement `Search` page, this feature will be challenging because the length of travel plans will be chagned dynamically.
 
-It is easy to implement frontend components after implement related backend models. All backend models should be implemented earlier than other services, and the model should remain unchanged until the project is over. When the model is fixed, the API will be implemented with reducers in frontend components. 
+It is easy to implement frontend components after implement related backend models. All backend models should be implemented earlier than other services, and the model should remain unchanged until the project is over. When the model is fixed, the API will be implemented with reducers in frontend components. After that, the testings for both frontend and backend will be followed to ensure the frontend and backend work properly
+
 
 Every members will challenge to implement both backend and frontend. All issues and communication should share with issue page and PR page. Below table is feature and assignee of the service. 
 
@@ -440,7 +450,29 @@ Every members will challenge to implement both backend and frontend. All issues 
 | ML feature      | sentence2vector                    | 6d    | 4,5    | Jang     | Would inference model be fast? Add ml model metric |
 | Google Maps API | connect the service and google API | 3d    | 3,4    | Hwang    |                                                    |
 
+### Frontend Testing
+| Page           | Feature                          | Time | Sprint | Assignee | Challenge                              |
+|----------------|----------------------------------|------|--------|----------|----------------------------------------|
+| Login Test          | Handle user session              | 1d   | 3      | Suh      |                                        |
+| Sign Up Test        | check user input valid           | 1d   | 3      | Han      |                                        |
+| My Travel Test      | list all my travels              | 1d   | 3      | Hwang    |                                        |
+| User Travel Test    | list all use travels             | 0.5d | 3      | Jang     |                                        |
+| Create Travel  Test | add travel component             | 2d   | 4    | Hwang    | Drag & Drop component, Hard test cases |
+| Edit Travel Test  | edit travel plan                 | 1d   | 4    | Jang     |                                        |
+| Travel Detail Test | Overview travel, comment         | 1d   | 4    | Suh      | handle likes, comments                 |
+| Search Test        | map user and travel within query | 1d   | 5    | Han      | Test execution time                    |
+| Header Test         | common page                      | 1d   | 3      | Hwang    |                                        |
+| User Profile Test   | change user info                 | 1d   | 4      | Jang     |                                        |
+| Travel Setting Test | change travel settint            | 1d   | 4      | Jang     |                                        |
+| Error Page Test     | 400, 500 errors                  | 1d   | 5      | Suh      |                                        |
 
+### Backend Testing
+| Model   | Feature            | Time | Sprint | Assignee | Challenge |
+|---------|--------------------|------|--------|----------|-----------|
+| User Test    | handle login       | 1d    | 3      | Jang     |           |
+| Travel Test  | travel information | 1d    | 3      | Han      |           |
+| Comment Test | comment on travel  | 1d    | 3      | Suh      |           |
+| place Test   | POI data           | 1d    | 3      | Hwang    |           |
 
 # Testing plan
 ### Unit testing
