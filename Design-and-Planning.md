@@ -1,5 +1,8 @@
 
-
+# Design Details
+## Frontend Design
+![frontend design](https://user-images.githubusercontent.com/44163510/67136534-7c70e100-f262-11e9-8261-b8a02f0d63d4.png)
+ 
 ## Frontend Components
 
 ### Containers
