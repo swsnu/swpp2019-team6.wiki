@@ -3,10 +3,13 @@
 ## Model
 
 Here is ER diagram of our model design
-![SWPP - ER diagram](https://user-images.githubusercontent.com/48465250/67136564-e38e9580-f262-11e9-9111-cd760586af49.png)
+![SWPP - ER diagram](https://user-images.githubusercontent.com/48465250/67137866-d4194780-f276-11e9-902b-b5a062553b13.png)
 
 This explains about ER diagram cardinality.
-<img width="787" alt="ER Cardinality" src="https://user-images.githubusercontent.com/48465250/67136645-12f1d200-f264-11e9-9562-adc01aa99c3a.png">
+<img width="300" alt="ER Cardinality2" src="https://user-images.githubusercontent.com/48465250/67137848-708f1a00-f276-11e9-971e-093dab001030.png">
+
+This ER diagram would implemented by django in our service. User and Schedule can have many-to-many relation because we can have many collaborators for one schedule. So I add additional mapping table for collaborators to represent it.
+I also add DL feature at travel table. For the recommendation purpose, we will store embedded vector for each travel plan by using Sentence2Vec model and calculate similarity when we recommend new travel plan.
 
 
 # Design Details
