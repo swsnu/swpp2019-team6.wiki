@@ -1,5 +1,13 @@
-##
+# Design and Planning Document
+
+## Model
+
+Here is ER diagram of our model design
 ![SWPP - ER diagram](https://user-images.githubusercontent.com/48465250/67136564-e38e9580-f262-11e9-9111-cd760586af49.png)
+
+This explains about ER diagram cardinality.
+<img width="787" alt="ER Cardinality" src="https://user-images.githubusercontent.com/48465250/67136645-12f1d200-f264-11e9-9562-adc01aa99c3a.png">
+
 
 # Design Details
 ## Frontend Design
