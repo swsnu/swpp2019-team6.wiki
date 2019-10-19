@@ -1,4 +1,7 @@
-# Design and Planning Document
+# System Architecture
+![System Architecture](https://user-images.githubusercontent.com/37146511/67139909-434f6580-f290-11e9-9bc3-233204f7ef9a.png)
+
+# Design Details
 
 ## Model
 
@@ -12,11 +15,10 @@ This explains about ER diagram cardinality.
 This ER diagram would implemented by django in our service. User and Schedule can have many-to-many relation because we can have many collaborators for one schedule. So I add additional mapping table for collaborators to represent it.
 I also add DL feature at travel table. For the recommendation purpose, we will store embedded vector for each travel plan by using Sentence2Vec model and calculate similarity when we recommend new travel plan.
 
-## View
+## Views
 ![View](https://user-images.githubusercontent.com/37146511/67139532-4a747480-f28c-11e9-8f52-f5f335f49838.png)
 
 
-# Design Details
 ## Frontend Design
 ![frontend design](https://user-images.githubusercontent.com/44163510/67136534-7c70e100-f262-11e9-8261-b8a02f0d63d4.png)
  
@@ -313,7 +315,8 @@ The data exchange between the frontend and the backend using the HTTP protocol c
 ![](https://user-images.githubusercontent.com/47855638/67137963-ed6ec380-f277-11e9-8588-83772d61805f.png)
 
 
-## Implementation Plan
+
+# Implementation Plan
 The purpose of our service is to share my travel plan and manage some detail travel plan with web application. For this purpose the `Create Travel` page and ` Travel Detail` page are the key feature of the service. Behind frontend components and relations `Create Travel` page and ` Travel Detail` page contains lots of components and backend details. We separate these page into small component to implement step by step. Each page and  backend model has its own test module, so try to remove dependency while implement service. 
 
 Some frontend components are quite similar, for example `My Travel` page and `User Travel` page have same format. We make the common part of these container to one component and try to implement this component early. The first schedule of frontend is to implement `Create Travel` and `Travel Detail` page. The second schedule of frontend is to implement `Search` page, this feature will be challenging because the length of travel plans will be chagned dynamically.
@@ -358,7 +361,7 @@ Every members will challenge to implement both backend and frontend. All issues 
 
 
 
-## Testing plan
+# Testing plan
 ### Unit testing
 We need to test for both frontend and backend. All components and modules need to be tested. 
 For the frontend, we use React and Redux, so we will use Jest and Enzyme for framework. We will use Mock and Spy for components with externel depedency.
