@@ -49,7 +49,7 @@ This explains about ER diagram cardinality.
     - `cancelButton Handler()`
       - Redirect to Login page.
 
-3. My Travel Schedule
+3. My Travel
     - `travelSchedules`
       - `this.state.travelSchedules` keeps save all schedules registered the user.
       - All contents should contain a title, a period, number of likes, description, image link, is_forked. 
@@ -71,7 +71,7 @@ This explains about ER diagram cardinality.
     - `getMoreSchedule()`
       - This method will be called when a user scroll down until the end of the page.
       - Request more travel schedules and append some schedules to `this.state.travelSchedules`
-4. User Schedule Profile
+4. User Travel
     - `travelSchedules`
       - `this.state.travelSchedules` keeps save all schedules registered the user.
       - All contents should contain a title, a period, number of likes, description, image link. 
@@ -81,7 +81,7 @@ This explains about ER diagram cardinality.
     - `getMoreSchedule()`
       - This method will be called when a user scroll down until the end of the page.
       - Request more travel schedules and append some schedules to `this.state.travelSchedules`
-5. Create Schedule
+5. Create Travel
     - `Title`, `Summary`, `Description`
       - Text data that a user writes
     - `Period`
@@ -93,9 +93,9 @@ This explains about ER diagram cardinality.
     - `clickSubmitHandler()`
       - This method will be called when a user clicks `Submit button`.
       - Create a new travel schedule and redirect to travel detail page.
-6. Edit Schedule
+6. Edit Travel
     - same as `Create Schedule` page, but initial state value would be travel information.
-7. Travel Schedule Detail
+7. Travel Detail
     - `Title`, `Summary`, `Description`
       - Text data that a user writes
     - `Period`
@@ -125,7 +125,7 @@ This explains about ER diagram cardinality.
     - `clickScheduleHandler()`
       - This method will be called when a user click `Travel Block`.
       - Redirect to some recommended travel detail page. 
-8. Schedule Setting
+8. Travel Setting
     - `collaborators`
       - The list of collaborators of the travel schedule.
     - `authorization`
@@ -155,7 +155,7 @@ This explains about ER diagram cardinality.
     - `clickSearchHandler()`
       - This method will be called when a user clicks `Search Button`.
       - Show the results of query with `Search Schedule` page.
-11. Recent Schedule
+11. Recent Travel
     - `popularTravel`, `recentTravel`
       - Travel Schedule lists.
     - `clickScheduleDetailHandler()`
@@ -164,7 +164,7 @@ This explains about ER diagram cardinality.
     - `getMoreSchedule()`
       - This method will be called when a user scroll down until the end of the page.
       - Request more travel schedules and append some schedules to `recentTravel`
-12. Search Schedule
+12. Search Travel
     - Same as `Recent Schedule` with specific data
 13. User Profile
     - `thumbnail`, `status`
@@ -304,6 +304,43 @@ This explains about ER diagram cardinality.
 
 ## Implementation Plan
 The purpose of our service is to share my travel plan and manage some detail travel plan with web application. For this purpose the `Create Travel` page and ` Travel Detail` page are the key feature of the service. Behind frontend components and relations `Create Travel` page and ` Travel Detail` page contains lots of components and backend details. We separate these page into small component to implement step by step. Each page and  backend model has its own test module, so try to remove dependency while implement service. 
+
 Some frontend components are quite similar, for example `My Travel` page and `User Travel` page have same format. We make the common part of these container to one component and try to implement this component early. The first schedule of frontend is to implement `Create Travel` and `Travel Detail` page. The second schedule of frontend is to implement `Search` page, this feature will be challenging because the length of travel plans will be chagned dynamically.
+
 It is easy to implement frontend components after implement related backend models. All backend models should be implemented earlier than other services, and the model should remain unchanged until the project is over. When the model is fixed, the API will be implemented with reducers in frontend components. 
+
 Every members will challenge to implement both backend and frontend. All issues and communication should share with issue page and PR page. Below table is feature and assignee of the service. 
+
+### Frontend
+
+| Page           | Feature                          | Time | Sprint | Assignee | Challenge                              |
+|----------------|----------------------------------|------|--------|----------|----------------------------------------|
+| Login          | Handle user session              | 1d   | 2      | Suh      |                                        |
+| Sign Up        | check user input valid           | 1d   | 3      | Han      |                                        |
+| My Travel      | list all my travels              | 2d   | 3      | Hwang    |                                        |
+| User Travel    | list all use travels             | 0.5d | 3      | Jang     |                                        |
+| Create Travel  | add travel component             | 7d   | 3,4    | Hwang    | Drag & Drop component, Hard test cases |
+| Edit Travel    | edit travel plan                 | 1d   | 3,4    | Jang     |                                        |
+| Travel Detail  | Overview travel, comment         | 3d   | 3,4    | Suh      | handle likes, comments                 |
+| Search         | map user and travel within query | 3d   | 4,5    | Han      | Test execution time                    |
+| Header         | common page                      | 1d   | 3      | Hwang    |                                        |
+| User Profile   | change user info                 | 1d   | 4      | Jang     |                                        |
+| Travel Setting | change travel settint            | 1d   | 4      | Jang     |                                        |
+| Error Page     | 400, 500 errors                  | 1d   | 5      | Suh      |                                        |
+
+
+### Backend Model
+
+| Model   | Feature            | Time | Sprint | Assignee | Challenge |
+|---------|--------------------|------|--------|----------|-----------|
+| User    | handle login       | 2    | 3      | Jang     |           |
+| Travel  | travel information | 2    | 3      | Han      |           |
+| Comment | comment on travel  | 2    | 3      | Suh      |           |
+| place   | POI data           | 2    | 3      | Hwang    |           |
+
+### Backend Service
+| Service         | Feature                            | Time | Sprint | Assignee | Challenge                                          |
+|-----------------|------------------------------------|------|--------|----------|----------------------------------------------------|
+| Search          | select travel matching query       | 4    | 4,5    | Han      | The most time consuming feature                    |
+| ML feature      | sentence2vector                    | 6    | 4,5    | Jang     | Would inference model be fast? Add ml model metric |
+| Google Maps API | connect the service and google API | 3    | 3,4    | Hwang    |                                                    |
