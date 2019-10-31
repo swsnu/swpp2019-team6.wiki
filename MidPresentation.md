@@ -3,6 +3,10 @@
 ### Goal
 implement up to “Create Travel” page
 
+### Presentation Plan
+1. Overview of our application
+2. Live demo
+3. QnA
 
 ### Scenario for demo
 - Sign up a new user
