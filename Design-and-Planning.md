@@ -6,7 +6,7 @@
 
 ![system_architecture_2](https://user-images.githubusercontent.com/37146511/70994979-ba7b6b80-2112-11ea-91cd-5d00a58d7669.png)
 
-This picture shows the overall structure of triplannet system. Frontend is implemented using React and Redux, with Material UI. Backend is mainly implemented using Django. The client sends HTTP request to our service, and gets HTTP response back. The two main components communicate with each other using data in JSON format. Google Maps API is connected to our service in order to enable place searching service. We included Universarial Sentence Encoder model(from Tensorflow-hub) into our backend to encode sentences to word embedding vectors.
+This picture shows the overall structure of triplannet system. Frontend is implemented using React and Redux, with Material UI. Backend is mainly implemented using Django. The client sends HTTP request to our service, and gets HTTP response back. The two main components communicate with each other using data in JSON format. Google Maps API is connected to our service in order to enable place searching service. We included Universarial Sentence Encoder model(from Tensorflow-hub) into our backend to encode sentences to word embedding vectors. Detailed explanation for each component will be provided in the following sections.
 
 
 # Design Details
