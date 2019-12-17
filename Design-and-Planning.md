@@ -3,9 +3,11 @@
 * Rev. 2.0 2019-12-17 - revised
 
 # System Architecture
-![System Architecture](https://user-images.githubusercontent.com/37146511/67139909-434f6580-f290-11e9-9bc3-233204f7ef9a.png)
 
-This is the simple MVC structure of Triplannet. View will be implemented using React, and model using Django. The view and the model will communicate with JSON form.
+![system_architecture_2](https://user-images.githubusercontent.com/37146511/70994979-ba7b6b80-2112-11ea-91cd-5d00a58d7669.png)
+
+This picture shows the overall structure of triplannet system. Frontend is implemented using React and Redux, with Material UI. Backend is mainly implemented using Django. The client sends HTTP request to our service, and gets HTTP response back. The two main components communicate with each other using data in JSON format. Google Maps API is connected to our service in order to enable place searching service. We included Universarial Sentence Encoder model(from Tensorflow-hub) into our backend to encode sentences to word embedding vectors.
+
 
 # Design Details
 
