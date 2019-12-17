@@ -28,83 +28,92 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
 
 ![View2](https://user-images.githubusercontent.com/37146511/70998989-d7686c80-211b-11ea-8f5f-a29fb200644f.png)
 
-
-1. Login page (/login)
+1. `Login page (/login)`
     - logging in with the user account
     - Users can log in with other services’ account(Google, Facebook, …)
-    - If a user clicks ‘Sign up’ button -> moves to ‘2. Sign up page’
+    - If a user clicks ‘Sign up’ button -> moves to 2. `Sign up page`
 
 
-2. Sign Up page (/sign_up)
+2. `Sign Up page (/sign_up)`
     - Signing up a new user
     - Duplicate check for ‘Email’ and ‘User Name’
     - Password requirements will be applied (longer than N characters, …)
-    - If a user clicks ‘Cancel’ or ‘Confirm’ button -> moves to ‘1. Login page’
+    - If a user clicks ‘Cancel’ or ‘Confirm’ button -> moves to 1. `Login page`
 
 
 * Header
     - Header block will always be on the top of the page.
     - If a user clicks reversed triangle of the header block -> Dropdown menu with ‘My Page’ and ‘Logout’ will be shown.
-    - If a user clicks ‘My Page’ in the dropdown menu -> moves to the user’s own ‘8. User Info page’.
-    - If a user clicks ‘Logout’ in the dropdown menu -> is logged out and moves to ‘1. Login page’
-    - If a user types in ‘@username’ -> list of users which include ‘username’ will be shown. If a user selects one of them -> moves to ‘8. User Info page’ of that user.
-    - If a user types in ‘keyword’ -> list of ‘#tag’ which include ‘keyword’ will be shown. If a user selects one of them -> moves to ‘4. Search page’ with the search result of ‘#tag’
+    - If a user clicks ‘My Page’ in the dropdown menu -> moves to the user’s own 8. `User Info page`.
+    - If a user clicks ‘Logout’ in the dropdown menu -> is logged out and moves to 1. `Login page`
+    - If a user types in ‘@username’ -> list of users which include ‘username’ will be shown. If a user selects one of them -> moves to 8. `User Info page` of that user.
+    - If a user types in ‘keyword’ -> list of ‘#tag’ which include ‘keyword’ will be shown. If a user selects one of them -> moves to 4. `Search page` with the search result of ‘#tag’
 
 
-3. Main page (/main)
-    - Main page for users. Logged in users will be redirected here from ‘1. Login page’
-    - Shows a few popular travel plans and infinite number of recent plans. (when the user keeps scrolling down, next bunch of recent travel plans will be loaded.)
-    - If a user clicks a travel plan block -> moves to ‘5. Travel Detail page’ of that travel plan.
+3. `Main page (/main)`
+    - Main page for users. Logged in users will be redirected here from 1. `Login page`
+    - Shows several popular travel plans and recent plans. (default: 10 plans each)
+    - If a user clicks a travel plan block -> moves to 5. `Travel Detail page` of that travel plan.
 
 
-4. Search page (/search)
+4. `Search page (/search)`
     - Showing the search result of ‘#tag’.
     - Only the search using a tag is supported.
-    - If a user clicks a travel plan block -> moves to ‘5. Travel Detail page’ of that travel plan.
+    - If a user clicks a travel plan block -> moves to 5. `Travel Detail page` of that travel plan.
 
 
-5. Travel Detail page (/travel/:id)
+5. `Travel Detail page (/travel/:id)`
     - Showing the detail of the travel plan.
-    - If a user clicks ‘Fork’ button -> This plan will be copied to the user’s travel list in ‘8. User Info page’, with the label of ‘Forked’.
+    - If a user clicks ‘Fork’ button -> This plan will be copied to the user’s travel list in 8. `User Info page`, with the label of ‘Forked’.
     - If a user is viewing the plan of himself or herself, ‘Fork’ button is disabled.
-    - If a user clicks the profile picture or the name of the author -> moves to ‘8. User Info page’ of the author.
+    - If a user clicks the profile picture or the name of the author -> moves to 8. `User Info page` of the author.
     - If a user clicks the triangle on the travel day block -> more detailed plans of the day are shown. These will disappear if the user clicks the triangle again.
     - Related plans are provided using our recommendation algorithm using ML.
-    - A user can push ‘Like’ or ‘Dislike’ button.
+    - A user can push ‘Like’ button.
     - A user can add comments for the plan.
 
 
-6. Create Travel page (/travel/create)
+6. `Create Travel page (/travel/create)`
     - Creating a new travel plan.
-    - Consists of two tabs: ‘Info’ for typing in information of the plan, and ‘Plan’ for making a detailed plan.
+	- A user can add a photo, a title, a summary, a description, and tags of a plan.
     - If a user clicks ‘Select Period’ button in ‘Info’ tab -> Calendar modal pop-up will appear and a user selects the period of a travel there.
-    - Behavior in ‘Plan’ tab will be discussed in detail later.
+	- Day blocks will be provided according to the selected periods. (ex 3 day blocks for 3-day-period)
+	- There are currently 5 kinds of travel blocks: Move, Food, Activity, Accomodation, Custom.
+	- A user can add plan block by drag-and-dropping travel blocks provided.
+	- A user can change the order of plan blocks by drag-and-dropping a travel block to desired position.
+	- A user can delete a plan block by drag-and-dropping it to the trash can icon.
+	- If a user finishes making a plan and clicks 'confirm', the plan is posted and the user is redirected to 5. `Travel Detail Page`.
 
-
-7. Edit Travel page (/travel/:id/edit)
+7. `Edit Travel page (/travel/:id/edit)`
     - Same as the create travel page, except that the existing plan will be loaded.
+	- If a user edits a travel plan, this will be stored as 'travel commit'. 'travel commit' will be merged into the origin plan when 'Merge' button is clicked.
 
-
-8. User Info page (/user/:id)
+8. `User Info page (/user/:id)`
     - Showing the information of a specific user.
     - If a user is viewing another user’s info page -> ‘Create a new plan’ button and ‘Edit’ button disappears.
-    - If a user clicks ‘Create a new plan’ button -> moves to ‘6. Create Travel page’.
-    - If a user clicks ‘Edit’ button -> moves to ‘9. Edit User Info page’.
+    - If a user clicks ‘Create a new plan’ button -> moves to 6. `Create Travel page`.
+    - If a user clicks ‘Edit’ button -> moves to 9. `Edit User Info page`.
     - If a user clicks ‘...’ button on a travel block -> Dropdown menu with ‘Edit’, ‘Delete’, and ‘Logout’ will be shown.
-    - If a user clicks ‘Edit’ in the dropdown menu -> moves to ‘7. Edit Travel page’ of that plan.
+    - If a user clicks ‘Edit’ in the dropdown menu -> moves to 7. `Edit Travel page` of that plan.
     - If a user clicks ‘Delete’ in the dropdown menu -> The travel plan is deleted after alerting.
-    - If a user clicks ‘Edit’ in the dropdown menu -> moves to ‘9. Travel Settings page’ of that plan.
+    - If a user clicks ‘Settings’ in the dropdown menu -> moves to 9. `Travel Settings page` of that plan.
+	- If the page is of now-logged-in user, plans to which the user is added as a collaborator is also shown.
+	- For plans on collaboration, 2 buttons are provided for dropdown menu when '...' button is clicked: 'Edit' and 'Quit'
+	- If a user clicks 'Quit' in the dropdown menu of a plan on collaboration -> The user will be removed from the collaborators list of the plan, and the plan will not show on the user's page.
+	- For plans that are not the head of a travel, 'Merge' button will be also shown in the dropdown menu.
+	- If a user clicks 'Merge' after some editing, the edited content will be applied to the origin travel.
 
 
-9. Edit User Info page (/user/:id/edit)
+9. `Edit User Info page (/user/:id/edit)`
     - Editing the information of a user.
     - If a user clicks ‘Change’ button -> Related input fields, ‘Cancel’ button, and ‘Confirm’ button will appear.
+	- User can change his/her password, nickname, and status message here. Each section has own 'Confirm' button, and this will apply changes for each item.
 
 
-10. Travel Settings page (/travel/:id/settings)
+10. `Travel Settings page (/travel/:id/settings)`
     - Manage collaborators and editing the settings of a travel plan.
     - If a user clicks ‘Add’ button -> Input field for username will appear. The behavior of the input field is the same as the search field of the header when searching a user.
-    - Dropdown boxes for setting ‘Visibility’ and ‘Comments’ is provided.
+    - Radio buttons for setting ‘Visibility’ and ‘Comments’ is provided.
 
 
 ## Frontend Design
