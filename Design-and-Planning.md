@@ -12,14 +12,15 @@ This is the simple MVC structure of Triplannet. View will be implemented using R
 ## Model
 
 Here is ER diagram of our model design
-![SWPP - ER diagram](https://user-images.githubusercontent.com/48465250/67137866-d4194780-f276-11e9-902b-b5a062553b13.png)
+![SWPP - ER diagram](https://user-images.githubusercontent.com/48465250/70980861-5eefb480-20f7-11ea-8d19-c83fb6e3a2ad.png)
 
 This explains about ER diagram cardinality.
 
 <img width="400" alt="ER Cardinality2" src="https://user-images.githubusercontent.com/48465250/67137848-708f1a00-f276-11e9-971e-093dab001030.png">
 
-This ER diagram would implemented by django in our service. User and Travel can have many-to-many relation because we can have many collaborators for one schedule. So I add additional mapping table for collaborators to represent it.
-I also add DL feature at travel table. For the recommendation purpose, we will store embedded vector for each travel plan by using Sentence2Vec model and calculate similarity when we recommend new travel plan.
+This ER diagram would implemented by django in our service. User and Travel can have many-to-many relation because we can have many collaborators for one schedule. So we add additional mapping table for collaborators to represent it. Similarly, we add Likes, View table for User and Travel many-to-many relation.
+We also add DL feature at travel table. For the recommendation purpose, we will store embedded vector for each travel plan by using Sentence2Vec model and calculate similarity when we recommend new travel plan. We also store distribution of block for the similar purpose
+We made nested design for the travel, travelCommit, travelDay, travelBlock to make a structure of travel. This design also make available to deal with a simple version control by travelCommit table, and modified field
 
 ## Views
 ![View](https://user-images.githubusercontent.com/37146511/67139532-4a747480-f28c-11e9-8f52-f5f335f49838.png)
