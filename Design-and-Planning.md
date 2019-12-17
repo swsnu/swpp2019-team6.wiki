@@ -1,5 +1,6 @@
 ## Revision History
 * Rev. 1.0 2019-10-19 - initial version
+* Rev. 2.0 2019-12-17 - revised
 
 # System Architecture
 ![System Architecture](https://user-images.githubusercontent.com/37146511/67139909-434f6580-f290-11e9-9bc3-233204f7ef9a.png)
@@ -114,25 +115,25 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
       - User id that a user entered.
     - `password`
       - User password that a user entered.
-    - `loginButtonHandler()`
+    - `onSubmit()`
       - Request login to backend, get user hash key
       - If a user succeed to login, this page will be redirected to recent schedule page.
       - If a user fail to login, the reason of login failure will be spanned below the password input tag. 
 2. Sign Up
-    - `username`
-      - User id that a user entered, this value always be checked to be  email format.
+    - `email`
+      - User id that a user entered, this value always be checked to be email format.
     - `password`
       - User password that a user entered.
     - `password_confirm`
-      - Password confirm that a user entered. This value is expected to be same with `password`.
+      - Password confirm that a user entered. This value is expected to be same with `password`. The confirmation is checked automatically with `onChange`
     - `nickname`
       - User nickname that a user entered.
     - `is_confirm_failure`
       - Boolean value
       - If the password and password confirm value are not same, this value will be true o.w. false.
-    - `checkUsername()`
-      - The username that user entered must be  identical under the database.
-      - When a user click `check` button next to the username input tag, this handler will request `checkUsername`.
+    - `checkEmail()`, `checkNickname()`
+      - The email/nickname that user entered must be identical under the database.
+      - When a user click `check` button next to the username input tag, this handler will request `checkEmail`, `checkNickname`.
       - If the claimed username is already in the database, the value of the username input tag would be `null` and alert.
       -  If the claimed username is not in the database, the `check` button is `disabled` until the user change the username value.
     - `signUpButtonHandler()`
@@ -160,9 +161,6 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
     - `clickCreateScheduleHandler()`
       - This method will be called when a user clicks `Create Button`.
       - Move to create travel page.
-    - `getMoreSchedule()`
-      - This method will be called when a user scroll down until the end of the page.
-      - Request more travel schedules and append some schedules to `this.state.travelSchedules`
 4. User Travel
     - `travelSchedules`
       - `this.state.travelSchedules` keeps save all schedules registered the user.
@@ -170,14 +168,15 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
     - `clickScheduleDetailHandler()`
       - This method will be called when a user click a travel block.
       - Move to travel detail page.
-    - `getMoreSchedule()`
-      - This method will be called when a user scroll down until the end of the page.
-      - Request more travel schedules and append some schedules to `this.state.travelSchedules`
 5. Create Travel
     - `Title`, `Summary`, `Description`
       - Text data that a user writes
-    - `Period`
-      - Travel period that contains year, month, day
+    - `Image`
+      - A user can add his/her image about the travel.
+    - `StartDate`
+      - Start datetime contains year, month, day
+    - `EndDate`
+      - End datetime contains year, month, day
     - `Tags`
       - Several tags started with '#'
     - `Travel Blocks`
@@ -190,27 +189,29 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
 7. Travel Detail
     - `Title`, `Summary`, `Description`
       - Text data that a user writes
+    - `Image`
+      - Image that users added
     - `Period`
       - Travel period that contains year, month, day
     - `Tags`
       - Several tags started with '#'
     - `Travel Blocks`
       - All travel block data, title, description, period ...
+    - `Recommendation Travels`
+      - All travels have their recommendation travels.
+      - Communicate with backend to show the recommendations.
     - `Comments`
       - All comments related to a travel schedule
     - `newComment`
       - A comment that a user writes
-    - `Likes`, `DisLikes`
-      - Integer value of `likes`, `dislikes` numbers
+    - `Likes`
+      - Integer value of `likes` numbers
     - `commentHandler()`
       - This method will be called when a user clicks `Comment button`.
       - Create a new comment  to travel detail page.
     - `clickLikeHandler()`
       - This method will be called when a user clicks `LIKE`.
       - The likes number of the travel will be added.
-    - `clickDislikeHandler()`
-      - This method will be called when a user clicks `DISLIKE`.
-      - The dislikes number of the travel will be added.
     - `clickForkHandler()`
       - This method will be called when a user clicks `Fork button`.
       - The travel schedule will be cloned to a user space.
@@ -235,6 +236,9 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
     - `clickIconHandler()`
       - This method will be called when a user clicks `Icon`.
       - Redirect to Recent Schedule page.
+    - `clickMyPage()`
+      - This method will be called when a user clicks `MyPage` button.
+      - Redirect to My Travel page.
     - `logoutHandler()`
       - This method will be called when a user clicks `Logout Button`.
       - Break the session and redirect to login page.
@@ -253,9 +257,6 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
     - `clickScheduleDetailHandler()`
       - This method will be called when a user clicks a travel block.
       - Move to travel detail page.
-    - `getMoreSchedule()`
-      - This method will be called when a user scroll down until the end of the page.
-      - Request more travel schedules and append some schedules to `recentTravel`
 12. Search Travel
     - Same as `Recent Schedule` with specific data
 13. User Profile
@@ -263,6 +264,8 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
       - Custom image, status  that represent the user.
     - `password`, `password confirm`
       - Password information to be edited.
+    - `handleProfile()`
+      - To handle image that user handles
     - `clickSubmitHandler()`
       - This method will be called when a user clicks `Submit Button`.
       - Submit changed the user profile.
@@ -272,14 +275,7 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
       - Redirect to Login page.
 
 ### Components
-1. Calendar
-    - `nextYearHandler()`
-      - Component shows next year page
-    - `nextMonthHandler()`
-      - Component shows next month page
-    - `clickDatetimeHandler()`
-      - Component changes the required datetime.
-2. TravelOverviewBlock
+1. TravelOverviewBlock
     - `clickTravelHandler()`
       - Redirect to travel detail page.
     - `clickEditScheduleHandler()`
@@ -291,11 +287,11 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
     - `clickScheduleSettingHandler()`
       - This method will be called when a user clicks `Setting Button`.
       - Move to travel setting page.
-3. TravelHeaderBlockView, TravelHeaderBlockEdit
+2. TravelHeaderBlockView, TravelHeaderBlockEdit
     - `clickSubmitHandler()`
       - This method will be called when a user clicks `Submit Button`.
       - Submit changed items.
-4. TravelDayBlockView, TravelDayBlockEdit
+3. TravelDayBlockView, TravelDayBlockEdit
     - `clickSubmitHandler()`
       - This method will be called when a user clicks `Submit Button`.
       - Submit changed items.
@@ -303,7 +299,7 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
       - This method will be called when a user clicks `Spread Button`(shape of inverted traingle).
       - show or hide the all units of this travel day block.
     
-5. TravelUnitBlockView, TravelUnitBlockEdit
+4. TravelUnitBlockView, TravelUnitBlockEdit
     - `clickSubmitHandler()`
       - This method will be called when a user clicks `Submit Button`.
       - Submit changed items.
@@ -316,7 +312,7 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
     - `clickTravelIconHandler()`
       - This method will be called when a user clicks `Icon`.
       - Span the Icon block to choose representatative icon of the unit.
-6. UserProfile
+5. UserProfile
     - `clickEditHandler()`
       - This method will be called when a user clicks `Edit Button`.
       - Redirect to User Profile page.
