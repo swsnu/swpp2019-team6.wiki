@@ -25,7 +25,8 @@ We also add DL feature at travel table. For the recommendation purpose, we will 
 We made nested design for the travel, travelCommit, travelDay, travelBlock to make a structure of travel. This design also make available to deal with a simple version control by travelCommit table, and modified field
 
 ## Views
-![View](https://user-images.githubusercontent.com/37146511/67139532-4a747480-f28c-11e9-8f52-f5f335f49838.png)
+
+![View2](https://user-images.githubusercontent.com/37146511/70998989-d7686c80-211b-11ea-8f5f-a29fb200644f.png)
 
 
 1. Login page (/login)
