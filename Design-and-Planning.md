@@ -404,8 +404,48 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
 
 ## Backend Design
 The data exchange between the frontend and the backend using the HTTP protocol consists of the following restful APIs.
-![](https://user-images.githubusercontent.com/47855638/67140274-05544080-f294-11e9-94fa-e9e514249af0.png)
+### User
+API | GET | POST | PUT | DELETE 
+------|-----|-----|------|--------- 
+user/auth/ |  X | login | X | X 
+user/signup/ | X | Create new user | X | X 
+user/:id/ | Get specified user | X | Edit specified user information | X |
+user/:id/profile_photo/ | X | X | Change user's profile photo | X |
+user/serach/:query/ | Search user by email | X | X | X |
+user/check/email/:email/ | Check duplicate email | X | X | X |
+user/check/nickname/:nickname/ | Check duplicate nickname | X | X | X |
+user/search_by_nickname/:query/ | Search user nickname | X | X | X 
+ 
+### Travel
 
+API | GET | POST | PUT | DELETE 
+------|-----|-----|------|--------- 
+travel/ | X | Create new travel | X | X | X |
+travel/:id/ | Get specified travel by request user | X | X | Delete specified travel |
+travel/:id/fork/ | X | Fork specified travel and create new travel | X | X |
+travel/:id/travelCommit/ | X | Create new travelCommit under specified travel  | X | X |
+travel/:id/comment/ | Get comment list of specified travel | Create new comment on specified travel | X | X |  
+travel/:tid/comment/:cid/ | X | X | Update specified comment | Delete specified comment | 
+travel/travelCommit/:id/photo/ | X | X | Change the photo of specified travel commit | X | 
+travel/travelCommit/:id/merge/ | X | Merge specified travel commit into travel | X | X |
+travel/recent/ | Get most recent travel list | X | X | X |
+travel/popular/ | Get most popular travel list | X | X | X | 
+travel/search/:query/ | Get travel list that contain specified tag | X | X | X |
+travel/user/:id/ | Get travel list written by specified user | X | X | X |
+travel/collaborator/:id/ |  Get travel list that specified user collaborating | X | X | X |
+travel/tag/:tag/ | Get tag list that contains specified tag | Create new tag | X | X | 
+travel/recommend/:id/ | Get similar recommendation travels by specified travel | X | X | X |
+travel/recommend/:uid/:tid/ | Get similar recommendation travels by user and travel | X | X | X |
+travel/settings/:id/ | X | X | Change settings of specified travel such as collaborators | X | 
+travel/view/:id/ | X | Update specified travel's viewer list | X | X |
+travel/like/:id/ | X | Update specified travel's like list | X | X |
+
+### Maps
+
+API | GET | POST | PUT | DELETE 
+------|-----|-----|------|---------
+maps/autocomplete/:query/ | Get autocomplete query and save it as cache | X | X | X
+maps/search/:query/ | Get search result of Google maps API and save result in cache | X | X | X | 
 ## Deployment
 ### API
 The service will deploy through two servers: backend, frontend. Each server should set https ssl to garantee secure communication between server and client. Our backend consist of django library and the database would be mounted on MySQL engine. The backend server always handle database with the engine and communicate with django models. The server also response several  requests asynchronously, nginx will be applied to server to handle the requests. If the requests would be expected hard with auto-complete search tab function, we can apply gunicon to the backend server to handle this.
