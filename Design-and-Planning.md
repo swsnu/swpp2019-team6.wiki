@@ -347,30 +347,29 @@ I also add DL feature at travel table. For the recommendation purpose, we will s
       - set edited travel information.
     - `deleteTravel()`
       - delete specific travel.
-    - `getDefaultTravel()`
-      - get default travel list to show recent travel page.
+    - `getRecentTravel()`
+      - get recent travel list to show recent travel page.
+    - `getPopularTravel()`
+      - get popular travel list that sorted with likes to show recent travel page.
     - `searchTravel()`
       - search travel query and get `popular travel` and `recent travel`.
     - `getUserTravel()`
       - get some travels that the user registered.
-    - `getScrollDownTravel()`
-      - When scroll down some pages, more travel data will be served.
-      - get additional travel list with pipeline and offset.
     - `forkTravel()`
       - clone the travel to the user.
+    - `mergeTravel()`
+      - merge the travel with origin travel.
     - `getRecommendTravel()`
       - request recommended travel with given travel(machine learning feature).
     - `likeToggle()`
       - change like status.
-    - `dislikeToggle()`
-      - change dislike status.
 3. Place
     - `getPlace()`
-      - get each travel information
+      - get each place information.
+    - `postTag()`
+      - cache information that place searched.
     - `searchPlace()`
-      - request recommend place list given place query.
-    - `getAddress()`
-      - request address with given the place.
+      - request autocomplete place list given place query.
 4. Comment
     - `getComments()`
       - request all comments related to the travel.
