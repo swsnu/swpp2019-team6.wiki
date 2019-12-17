@@ -28,20 +28,20 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
 
 ![View2](https://user-images.githubusercontent.com/37146511/70998989-d7686c80-211b-11ea-8f5f-a29fb200644f.png)
 
-1. `Login page (/login)`
+1. `Login page` (/login)
     - logging in with the user account
     - Users can log in with other services’ account(Google, Facebook, …)
     - If a user clicks ‘Sign up’ button -> moves to 2. `Sign up page`
 
 
-2. `Sign Up page (/sign_up)`
+2. `Sign Up page` (/sign_up)
     - Signing up a new user
     - Duplicate check for ‘Email’ and ‘User Name’
     - Password requirements will be applied (longer than N characters, …)
     - If a user clicks ‘Cancel’ or ‘Confirm’ button -> moves to 1. `Login page`
 
 
-* Header
+* `Header`
     - Header block will always be on the top of the page.
     - If a user clicks reversed triangle of the header block -> Dropdown menu with ‘My Page’ and ‘Logout’ will be shown.
     - If a user clicks ‘My Page’ in the dropdown menu -> moves to the user’s own 8. `User Info page`.
@@ -50,19 +50,19 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
     - If a user types in ‘keyword’ -> list of ‘#tag’ which include ‘keyword’ will be shown. If a user selects one of them -> moves to 4. `Search page` with the search result of ‘#tag’
 
 
-3. `Main page (/main)`
+3. `Main page` (/main)
     - Main page for users. Logged in users will be redirected here from 1. `Login page`
     - Shows several popular travel plans and recent plans. (default: 10 plans each)
     - If a user clicks a travel plan block -> moves to 5. `Travel Detail page` of that travel plan.
 
 
-4. `Search page (/search)`
+4. `Search page` (/search)
     - Showing the search result of ‘#tag’.
     - Only the search using a tag is supported.
     - If a user clicks a travel plan block -> moves to 5. `Travel Detail page` of that travel plan.
 
 
-5. `Travel Detail page (/travel/:id)`
+5. `Travel Detail page` (/travel/:id)
     - Showing the detail of the travel plan.
     - If a user clicks ‘Fork’ button -> This plan will be copied to the user’s travel list in 8. `User Info page`, with the label of ‘Forked’.
     - If a user is viewing the plan of himself or herself, ‘Fork’ button is disabled.
@@ -73,7 +73,7 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
     - A user can add comments for the plan.
 
 
-6. `Create Travel page (/travel/create)`
+6. `Create Travel page` (/travel/create)
     - Creating a new travel plan.
 	- A user can add a photo, a title, a summary, a description, and tags of a plan.
     - If a user clicks ‘Select Period’ button in ‘Info’ tab -> Calendar modal pop-up will appear and a user selects the period of a travel there.
@@ -84,11 +84,11 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
 	- A user can delete a plan block by drag-and-dropping it to the trash can icon.
 	- If a user finishes making a plan and clicks 'confirm', the plan is posted and the user is redirected to 5. `Travel Detail Page`.
 
-7. `Edit Travel page (/travel/:id/edit)`
+7. `Edit Travel page` (/travel/:id/edit)
     - Same as the create travel page, except that the existing plan will be loaded.
 	- If a user edits a travel plan, this will be stored as 'travel commit'. 'travel commit' will be merged into the origin plan when 'Merge' button is clicked.
 
-8. `User Info page (/user/:id)`
+8. `User Info page` (/user/:id)
     - Showing the information of a specific user.
     - If a user is viewing another user’s info page -> ‘Create a new plan’ button and ‘Edit’ button disappears.
     - If a user clicks ‘Create a new plan’ button -> moves to 6. `Create Travel page`.
@@ -104,13 +104,13 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
 	- If a user clicks 'Merge' after some editing, the edited content will be applied to the origin travel.
 
 
-9. `Edit User Info page (/user/:id/edit)`
+9. `Edit User Info page` (/user/:id/edit)
     - Editing the information of a user.
     - If a user clicks ‘Change’ button -> Related input fields, ‘Cancel’ button, and ‘Confirm’ button will appear.
 	- User can change his/her password, nickname, and status message here. Each section has own 'Confirm' button, and this will apply changes for each item.
 
 
-10. `Travel Settings page (/travel/:id/settings)`
+10. `Travel Settings page` (/travel/:id/settings)
     - Manage collaborators and editing the settings of a travel plan.
     - If a user clicks ‘Add’ button -> Input field for username will appear. The behavior of the input field is the same as the search field of the header when searching a user.
     - Radio buttons for setting ‘Visibility’ and ‘Comments’ is provided.
