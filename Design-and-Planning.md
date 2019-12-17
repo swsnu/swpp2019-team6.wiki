@@ -333,7 +333,7 @@ We made nested design for the travel, travelCommit, travelDay, travelBlock to ma
       - Redirect to User Profile page.
 
 
-### Reducers(with actions)
+### Reducers(with actions) & Service
 1. User
     - `getUser()`
       - get a user profile like status, thumbnail, etc.
